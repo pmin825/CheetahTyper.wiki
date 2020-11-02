@@ -1,9 +1,11 @@
 ## MVP List 
 
-*  Start and reset game
+[TimerTyper](https://github.com/pmin825/TimerTyper/wiki/ "TimerTyper"), TimerTyper is a game that allows users to work on their typing speed in a fun way. Each level of this game will have a paragraph for the user to type, and a certain amount of time allotted to finish typing that paragraph. If the user successfully completes the paragraph prior to time running out, they move on to the next level. 
 
-*  User's can select starting difficulty
+1)  Start and reset game
 
-*  Countdown timer and Level indicator
+2)  User's can select starting difficulty
 
-*  Real-time indicators letting the user know when a word is typed correctly or incorrectly. ex: green highlight when spelled right, red highlight when spelled wrong. 
+3)  Countdown timer and Level indicator
+
+4)  Real-time indicators letting the user know when a word is typed correctly or incorrectly. ex: green highlight when spelled right, red highlight when spelled wrong. 
