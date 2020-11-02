@@ -4,9 +4,9 @@
 # CheetahTyper Design Documents
 
 [CheetahTyper Live](https://github.com/pmin825/CheetahTyper/wiki/)
-* [Technologies/Libraries/APIs](https://github.com/pmin825/CheetahTyper/wiki/)
-* [MVP List](https://github.com/pmin825/CheetahTyper/wiki/)
-* [Implementation Timeline](https://github.com/pmin825/CheetahTyper/wiki/)
+* [Technologies/Libraries/APIs](https://github.com/pmin825/CheetahTyper/wiki/Technologies,-Libraries,-APIs)
+* [MVP List](https://github.com/pmin825/CheetahTyper/wiki/MVP-List)
+* [Implementation Timeline](https://github.com/pmin825/CheetahTyper/wiki/Implementation-Timeline)
 
 
 
