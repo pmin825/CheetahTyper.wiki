@@ -1,12 +1,12 @@
-# Welcome to TimerTyper's Wiki!
+# Welcome to CheetahTyper's Wiki!
 
 
-# TimerTyper Design Documents
+# CheetahTyper Design Documents
 
-[TimerTyper Live](https://github.com/pmin825/TimerTyper/wiki/)
-* [Technologies/Libraries/APIs](https://github.com/pmin825/TimerTyper/wiki/)
-* [MVP List](https://github.com/pmin825/TimerTyper/wiki/)
-* [Implementation Timeline](https://github.com/pmin825/TimerTyper/wiki/)
+[CheetahTyper Live](https://github.com/pmin825/CheetahTyper/wiki/)
+* [Technologies/Libraries/APIs](https://github.com/pmin825/CheetahTyper/wiki/)
+* [MVP List](https://github.com/pmin825/CheetahTyper/wiki/)
+* [Implementation Timeline](https://github.com/pmin825/CheetahTyper/wiki/)
 
 
 
