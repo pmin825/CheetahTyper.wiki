@@ -1,6 +1,16 @@
+# Welcome to TimerTyper's Wiki!
+
+
+# TimerTyper Design Documents
+
+[TimerTyper Live](https://github.com/pmin825/TimerTyper/wiki/)
+* [Technologies/Libraries/APIs](https://github.com/pmin825/TimerTyper/wiki/)
+* [MVP List](https://github.com/pmin825/TimerTyper/wiki/)
+* [Implementation Timeline](https://github.com/pmin825/TimerTyper/wiki/)
+
 # TimerTyper
 
-[BidUp](https://github.com/pmin825/TimerTyper/wiki/_new "TimerTyper"), TimerTyper is a game that allows users to work on their typing speed in a fun way. Each level of this game will have a paragraph for the user to type, and a certain amount of time allotted to finish typing that paragraph. If the user successfully completes the paragraph prior to time running out, they move on to the next level. 
+[TimerTyper](https://github.com/pmin825/TimerTyper/wiki/ "TimerTyper"), TimerTyper is a game that allows users to work on their typing speed in a fun way. Each level of this game will have a paragraph for the user to type, and a certain amount of time allotted to finish typing that paragraph. If the user successfully completes the paragraph prior to time running out, they move on to the next level. 
 
 ## Technologies, Libraries, APIs 
 
